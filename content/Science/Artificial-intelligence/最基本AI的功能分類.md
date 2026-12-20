@@ -21,4 +21,4 @@ published: true
 
 ---
 links:
-- [[監督式學習及非監督式學習|監督式學習及非監督式學習]]
+- [[04_published-content/Science/Artificial-intelligence/監督式學習及非監督式學習|監督式學習及非監督式學習]]

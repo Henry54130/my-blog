@@ -1,11 +1,9 @@
 ---
 tags:
   - google
-  - AI
-  - google-Gemma
   - AI-model
 created: 2026-07-29
-alias: google PLE
+aliases: google PLE
 published: true
 ---
 

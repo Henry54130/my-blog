@@ -12,4 +12,5 @@ published: true
 
 
 地點：陶朱隱園
-![[75_Life-Recording/Travel/陶朱隱園/陶朱隱園_正3.jpg]]
+Nextcloud: [🖼️ 陶朱隱園_正3.jpg](http://asus.tailc5dbc8.ts.net:8081/s/xzYw4pqg8edTmZZ)
+![](http://asus.tailc5dbc8.ts.net:8081/s/xzYw4pqg8edTmZZ/preview)
